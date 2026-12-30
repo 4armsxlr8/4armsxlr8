@@ -8,4 +8,4 @@
 
 ### Links
 
-[Zenn](https://zenn.dev/4arms) · [pub.dev](https://pub.dev/publishers/4arms.dev/packages)
+[4arms.dev](https://4arms.dev) · [Zenn](https://zenn.dev/4arms) · [pub.dev](https://pub.dev/publishers/4arms.dev/packages)
